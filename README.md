@@ -1,31 +1,11 @@
 # <div align="center">Hi 👋 I am Akshat Singh</div>
 
-## **About Me :** 
-```javascript
-const akshat = {
-    code: ["ReactJS", "Node.js", "Javascript", "Typescript", "Next.js"],
-    askMeAbout: ["web dev", "tech", "solving real-world problems"],
-    technologies: {
-        backEnd: {
-            js: ["Node", "Express", "JWT"],
-        },
-        frontEnd: {
-            core: ["Javascript", "HTML", "CSS"],
-            frameworks: ["ReactJS", "Next.js", "TailwindCSS"],
-        },
-        databases: ["MongoDB", "Postgres"],
-        misc: ["Docker", "AWS", "ContextAPI"]
-    },
-    architecture: ["Serverless Architecture", "Event-driven systems"],
-    currentFocus: "Problem-solving solutions",
-    funFact: "I'm always up for a challenge—especially if it involves debugging or building something meaningful!"
-};
-```
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...
-- 🔭 I’m currently working on solving **real-world problems** through innovative tech solutions.
-- 🌱 I’m diving deep into **Next.js**, **Docker**, and **Node.js** to enhance my development skills.
-- 👯 I’m open to collaborating on impactful projects that make a difference.
-- 💬 Feel free to ask me about **data structures**
+### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> About me...
+- 👋 I'm a developer who enjoys turning random ideas into products people can actually use.
+- ⚡ I enjoy building full-stack applications with a strong focus on clean UI, performance, and developer experience.
+- 🌱 These days I'm learning more about AI workflows, backend architecture, and cloud technologies.
+- 🤝 I love meeting people who are passionate about building cool things.
+- 💬 Always happy to chat about web development, startups, or building products from scratch.
 
 ## **Tech Stack :**
 
@@ -48,4 +28,4 @@ const akshat = {
 [![Linkedin Badge](https://img.shields.io/badge/-akshatsingh-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/singh-akshat)](https://www.linkedin.com/in/singh-akshat)
 [![Github Badge](https://img.shields.io/badge/-abhi--yo-black?style=flat&logo=github&logoColor=white&link=https://github.com/abhi-yo)](https://github.com/abhi-yo)
 [![Gmail Badge](https://img.shields.io/badge/-akshatsing11-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:akshatsing11@gmail.com)](mailto:akshatsing11@gmail.com)
-[![Portfolio Badge](https://img.shields.io/badge/-Portfolio-47CCCC?style=flat&logo=Google-Chrome&logoColor=white&link=https://www.akshatsingh.xyz/)](https://www.akshatsingh.xyz/)
+[![Portfolio Badge](https://img.shields.io/badge/-Portfolio-47CCCC?style=flat&logo=Google-Chrome&logoColor=white&link=https://www.akshatsingh.xyz/)](https://www.akshatsingh.site/)
