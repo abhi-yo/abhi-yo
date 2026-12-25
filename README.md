@@ -1,4 +1,4 @@
-I build web apps and games.
+Code, interfaces, and free software.
 
 [Website](https://www.akshatsingh.site) · [X](https://x.com/akshatbuilds) · [LinkedIn](https://www.linkedin.com/in/singh-akshat) · [Email](mailto:akshatsing11@gmail.com)
 
