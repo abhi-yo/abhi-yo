@@ -1,6 +1,4 @@
-Frontend developer in Gurgaon. I build interfaces and edit video.
-
-Currently building a collaborative editor on CRDTs.
+I build full-stack products, from the interface to the backend. I also make games and edit video.
 
 [Website](https://www.akshatsingh.site) · [X](https://x.com/akshatbuilds) · [LinkedIn](https://www.linkedin.com/in/singh-akshat) · [Email](mailto:akshatsing11@gmail.com)
 
