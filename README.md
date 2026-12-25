@@ -1,4 +1,4 @@
-Full-stack developer. I build web apps and games.
+I build web apps and games.
 
 [Website](https://www.akshatsingh.site) · [X](https://x.com/akshatbuilds) · [LinkedIn](https://www.linkedin.com/in/singh-akshat) · [Email](mailto:akshatsing11@gmail.com)
 
