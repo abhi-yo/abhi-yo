@@ -1,4 +1,4 @@
-I build full-stack products, from the interface to the backend. I also make games and edit video.
+I make things for the web. So far: a chat app for strangers, a horror game, and a graveyard for dead startups.
 
 [Website](https://www.akshatsingh.site) · [X](https://x.com/akshatbuilds) · [LinkedIn](https://www.linkedin.com/in/singh-akshat) · [Email](mailto:akshatsing11@gmail.com)
 
